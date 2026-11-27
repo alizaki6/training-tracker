@@ -1,7 +1,7 @@
 {
   "name": "3-Day Training Tracker",
   "short_name": "Training Log",
-  "description": "Offline workout logging and weekly comparisons for a 3-day training split.",
+  "description": "Offline workout logging for the updated 3-day training split with previous-week comparisons.",
   "id": "./",
   "start_url": "./",
   "scope": "./",

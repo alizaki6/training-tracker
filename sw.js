@@ -1,5 +1,5 @@
 /* Offline app shell cache. Bump the version after changing assets. */
-const CACHE_NAME = 'training-tracker-static-v1';
+const CACHE_NAME = 'training-tracker-static-v4';
 const APP_FILES = ['./','./index.html','./manifest.webmanifest','./icons/icon-192.png','./icons/icon-512.png','./icons/apple-touch-icon.png'];
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(CACHE_NAME).then(cache => cache.addAll(APP_FILES)).then(()=>self.skipWaiting()));
